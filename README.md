@@ -1,2 +1,2 @@
-# prv_projects.github.io
+# prv-projects.github.io
 Unity game website
